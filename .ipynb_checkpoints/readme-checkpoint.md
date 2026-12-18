@@ -23,3 +23,11 @@ California Housing Dataset (`housing.csv`).
 
 ## Outcome
 Successfully implemented NumPy array operations, broadcasting, matrix multiplication and statistical analysis without using explicit loops.
+
+## Key Learnings
+
+- Created and manipulated 1D, 2D, and 3D NumPy arrays.
+- Applied broadcasting and vectorized operations.
+- Performed matrix multiplication.
+- Calculated mean, standard deviation, and correlation using real-world data.
+- Practiced Git branching and version control.
